@@ -1,0 +1,71 @@
+*{
+  padding: 0%;
+  margin:0%;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color:black;
+  color:white;
+}
+
+.navbar-brand{
+  font-weight: bold;
+}
+.nav-item:hover{
+  background-color:green;
+  transition-duration: 2s;
+  box-shadow:rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+  box-sizing: border-box;
+}
+#myimage{
+  padding-top: 200px;
+  padding:50px;
+  border-radius: 50%;
+  margin-left: 55px;
+}
+#imagetext{
+  text-align: center;
+  font-style: italic;
+  padding-top: 100px;
+  margin-bottom:50px;
+}
+#about-para{
+padding-top:70px;
+padding-bottom: 70px;
+margin-left:100px;
+margin-right: 100px;
+ text-align: justify;
+}
+#about-box{
+  box-shadow:
+    0 0 20px 5px #006400,  
+    0 0 30px 10px #006400,
+    0 0 40px 15px #006400;
+  border-radius: 12px;
+  border: 2px solid #004d00;
+}
+
+
+#skills-h2{
+  text-align: center;
+   font-style: italic;
+   padding-top: 50px;
+   padding-bottom: 50px;
+}
+
+/*my image---*/
+#intro-img{
+  padding-top: 500px;
+  padding:50px;
+  border-radius: 50%;
+  margin-left: 55px;
+ margin-top: 50px;
+
+}
+#bold-text{
+  padding-top: 110px;
+  padding-right:50px ;
+  justify-self: center;
+}
+.card-title{
+  text-align: justify;
+  text-align: center;
+}
